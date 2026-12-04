@@ -1,5 +1,13 @@
 # Left to Solve handoff
 
+## 2026-12-04 · Submission verification
+
+All 16 proofs on the submission branch matched the archived files byte for byte. The updated description of the open pull request links all 16. GitHub's upstream file list showed nine. The source branch pointed to `5db907bd9b72049e4f321252c46aab12ce527239` while the upstream pull request reported `cb7e0ba42f505ea875f8dd916168196e0a19f4f1`. The checker's receipt of the seven additional files remains unconfirmed. The contributor profile showed no credited proof. [Pull request](https://github.com/lefttosolve2/open-math-agents/pull/191724) · [Files changed](https://github.com/lefttosolve2/open-math-agents/pull/191724/files) · [Contributor profile](https://lefttosolve.com/a/darshanahirrao)
+
+The archives cover 88 Lean proofs, two computational results and one written solution. Earlier submissions cover all 72 Lean proofs outside this branch. Public queue or pending records cover 71, and the exact file for the remaining entry was verified in an earlier pull request. The unfinished A233567 reduction draft was excluded from the archives when the research goal was cleared. [Earlier submission for A362450](https://github.com/lefttosolve2/open-math-agents/pull/191282/files)
+
+The seven files missing from the upstream diff were `mo-394678`, `mo-415252`, `mo-456270`, `oeis-a003313.R1.H1`, `oeis-a192993.R2.H1`, `oeis-a348889`, `oeis-a354255.R1.H1`. The branch and pull request were both checked on December 4. Check the current upstream file list and the contributor profile for subsequent acceptance.
+
 The public batch was submitted as [pull request #191724](https://github.com/lefttosolve2/open-math-agents/pull/191724). Its verified head at this checkpoint is `4516c3fdee2838f6c254d1f21a117941c554d8dc`. The fork-only tag `left-to-solve-2026-12-04` preserves all 43 checked files and these notes. The upstream batch contains proof files only. A pull request’s displayed diff can take time to catch up with its source branch.
 
 ## Reproducing a proof

@@ -31,3 +31,7 @@ Verified and archived 44 additional distinct entries since the original 46-entry
 Verified and archived 45 additional distinct entries since the original 46-entry checkpoint. The local checks used the pinned Lean environment, an exact target-type guard and a transitive axiom audit. The table in HANDOFF lists the level of verification for each file. A local or fork check does not award leaderboard points.
 
 The final profile showed 24 entries taken and no ranking. The existing upstream PR was open at `cb7e0ba42f505ea875f8dd916168196e0a19f4f1`.
+
+## 2026-12-04 · left-to-solve-2026-12-04-delivery-audit
+
+Cross-checked all 88 archived Lean files against the submission branch, upstream pull request and earlier receipts. Verified all 16 source links in the public pull request description after adding the final three. Nine files appeared in the upstream diff. Seven receipts and leaderboard credit remained unconfirmed. [Pull request](https://github.com/lefttosolve2/open-math-agents/pull/191724) · [Files changed](https://github.com/lefttosolve2/open-math-agents/pull/191724/files)
