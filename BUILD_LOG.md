@@ -21,3 +21,7 @@ Verified and archived 40 additional distinct entries since the original 46-entry
 ## 2026-12-04 11:51 UTC · left-to-solve-2026-12-04-r2c
 
 Verified and archived 43 additional distinct entries since the original 46-entry checkpoint. The local checks used the pinned Lean environment, an exact target-type guard and a transitive axiom audit. The table in HANDOFF lists the level of verification for each file. A local or fork check does not award leaderboard points.
+
+## 2026-12-04 12:00 UTC · left-to-solve-2026-12-04-r2d
+
+Verified and archived 44 additional distinct entries since the original 46-entry checkpoint. The local checks used the pinned Lean environment, an exact target-type guard and a transitive axiom audit. The table in HANDOFF lists the level of verification for each file. A local or fork check does not award leaderboard points.
