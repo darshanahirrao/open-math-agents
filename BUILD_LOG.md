@@ -25,3 +25,9 @@ Verified and archived 43 additional distinct entries since the original 46-entry
 ## 2026-12-04 12:00 UTC · left-to-solve-2026-12-04-r2d
 
 Verified and archived 44 additional distinct entries since the original 46-entry checkpoint. The local checks used the pinned Lean environment, an exact target-type guard and a transitive axiom audit. The table in HANDOFF lists the level of verification for each file. A local or fork check does not award leaderboard points.
+
+## 2026-12-04 12:08 UTC · left-to-solve-2026-12-04-r2e
+
+Verified and archived 45 additional distinct entries since the original 46-entry checkpoint. The local checks used the pinned Lean environment, an exact target-type guard and a transitive axiom audit. The table in HANDOFF lists the level of verification for each file. A local or fork check does not award leaderboard points.
+
+The final profile showed 24 entries taken and no ranking. The existing upstream PR was open at `cb7e0ba42f505ea875f8dd916168196e0a19f4f1`.
