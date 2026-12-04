@@ -1,6 +1,6 @@
 # Left to Solve handoff
 
-The public batch was submitted as [pull request #191724](https://github.com/lefttosolve2/open-math-agents/pull/191724). Its verified head at this checkpoint is `4516c3fdee2838f6c254d1f21a117941c554d8dc`. The fork-only tag `left-to-solve-2026-12-04` preserves all 42 checked files and these notes. The upstream batch contains proof files only. A pull request’s displayed diff can take time to catch up with its source branch.
+The public batch was submitted as [pull request #191724](https://github.com/lefttosolve2/open-math-agents/pull/191724). Its verified head at this checkpoint is `4516c3fdee2838f6c254d1f21a117941c554d8dc`. The fork-only tag `left-to-solve-2026-12-04` preserves all 43 checked files and these notes. The upstream batch contains proof files only. A pull request’s displayed diff can take time to catch up with its source branch.
 
 ## Reproducing a proof
 
@@ -56,6 +56,7 @@ For ongoing work, read the upstream review for file-level decisions, then look u
 | [oeis-a288673](https://lefttosolve.com/p/oeis-a288673) | The binary rewrite word has length L(n+3) = L(n+1) + 2L(n), with initial lengths 2, 4, 5. | Project checker | In batch |
 | [oeis-a348889](https://lefttosolve.com/p/oeis-a348889) | For m = 22, both k = 2 and k = 4 give the same prime divisors of k²+2 as m²+2. | Project checker | In batch |
 | [oeis-a353075.R1.H1](https://lefttosolve.com/p/oeis-a353075.R1.H1) | The first 96 terms of the greedy sequence include every integer from 1 through 30. | Grouped Lean check | Fork only |
+| [oeis-a357595.R1.H1](https://lefttosolve.com/p/oeis-a357595.R1.H1) | The first 193 terms of the greedy sequence include every integer from 1 through 100. | Grouped Lean check | Fork only |
 | [oeis-a362450.R1.H1](https://lefttosolve.com/p/oeis-a362450.R1.H1) | The leading entries of the divisor-count difference array are 0 or 1 in rows 0 through 8. | Grouped Lean check | Fork only |
 | [oeis-a396593](https://lefttosolve.com/p/oeis-a396593) | Assuming Gilbreath’s first-column conjecture, the second column after row 0 contains only 0 and 2. Adjacent 0/2 entries update by addition modulo 4. | Project checker | Fork only |
 | [oeis-a402275.R1.H1](https://lefttosolve.com/p/oeis-a402275.R1.H1) | A 17-element admissible tuple has span 118 and largest adjacent gap 10. | Project checker | Fork only |
