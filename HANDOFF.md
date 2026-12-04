@@ -64,3 +64,39 @@ For ongoing work, read the upstream review for file-level decisions, then look u
 ## Independent finite checks
 
 Run `python3 finite_verification.py` to reproduce the finite calculations and their integer witnesses. The Python checks are recorded separately from the Lean verification counts. The accompanying local report also gives a written answer on primitive subspaces over finite fields and a generalization of the registered GL₂ lifting calculation. [Finite-field question](https://mathoverflow.net/q/371302) · [Normalizer question](https://mathoverflow.net/q/311838)
+
+## Leaderboard follow-up proofs
+
+The checkpoint left-to-solve-2026-12-04-r2a stores 29 additional checked entries. The second-round status below covers the current archive. To rerun a file use the project setup and check commands above. For official credit see [the author profile](https://lefttosolve.com/a/darshanahirrao) and the [upstream submission queue](https://github.com/lefttosolve2/open-math-agents/pulls/darshanahirrao). Continue with first-solve candidates and check both submission queues before publication.
+
+| Catalogue entry | What the file establishes | Verification |
+|---|---|---|
+| [mo-116686](https://lefttosolve.com/p/mo-116686) | A first-order theory is satisfiable exactly when every finite subtheory is satisfiable. | Lean type and axiom check plus project lint |
+| [mo-131174](https://lefttosolve.com/p/mo-131174) | Every finite multiplicative subgroup of a field is cyclic. | Lean type and axiom check plus project lint |
+| [mo-141603](https://lefttosolve.com/p/mo-141603) | The displayed entire function has values 1 and 0 at 0 and 1. | Lean type and axiom check plus project lint |
+| [mo-146434](https://lefttosolve.com/p/mo-146434) | The arithmetic mean of two nonnegative real numbers bounds their geometric mean. | Lean type and axiom check plus project lint |
+| [mo-150568](https://lefttosolve.com/p/mo-150568) | The Riemann zeta function is nonzero for real part at least one under Mathlib’s convention at the pole. | Lean type and axiom check plus project lint |
+| [mo-183138](https://lefttosolve.com/p/mo-183138) | The nth term of a nonnegative decreasing summable sequence is at most its total sum divided by n+1. | Lean type and axiom check plus project lint |
+| [mo-227828](https://lefttosolve.com/p/mo-227828) | A measure supported on a countable subset of the reals is mutually singular with any atomless measure. | Lean type and axiom check plus project lint |
+| [mo-234187](https://lefttosolve.com/p/mo-234187) | A real two-by-two matrix of determinant one has squared Frobenius norm at least two, attained by the identity. | Lean type and axiom check plus project lint |
+| [mo-280566](https://lefttosolve.com/p/mo-280566) | Euler’s theorem gives exponent 2^(ν−1) for units modulo 2^ν. | Lean type and axiom check plus project lint |
+| [mo-301754](https://lefttosolve.com/p/mo-301754) | The implicit scalar equation with a positive-part term has the stated two-branch explicit solution. | Lean type and axiom check plus project lint |
+| [mo-311826](https://lefttosolve.com/p/mo-311826) | An integer-valued additive character of a finite group vanishes everywhere. | Lean type and axiom check plus project lint |
+| [mo-337392](https://lefttosolve.com/p/mo-337392) | A first-order theory is satisfiable exactly when every finite subtheory is satisfiable. | Lean type and axiom check plus project lint |
+| [mo-378574](https://lefttosolve.com/p/mo-378574) | The Riemann zeta function has no zero in the closed right half-plane Re(s) ≥ 1 away from its pole. | Lean type and axiom check plus project lint |
+| [mo-388570](https://lefttosolve.com/p/mo-388570) | If a,b are nonnegative and a+b ≤ c+d, their maximum is at most twice max(c,d). | Lean type and axiom check plus project lint |
+| [mo-402958](https://lefttosolve.com/p/mo-402958) | Adding a sum of squares to a positive denominator leaves its reciprocal positive and at most its original value. | Lean type and axiom check plus project lint |
+| [mo-412548](https://lefttosolve.com/p/mo-412548) | A subset of the real line is compact exactly when it is closed and bounded. | Lean type and axiom check plus project lint |
+| [mo-418802](https://lefttosolve.com/p/mo-418802) | Every proper filter extends to an ultrafilter. | Lean type and axiom check plus project lint |
+| [mo-440511](https://lefttosolve.com/p/mo-440511) | For real functions, the Lipschitz condition is equivalent to a bound on every translated increment. | Lean type and axiom check plus project lint |
+| [mo-447673](https://lefttosolve.com/p/mo-447673) | For nonzero k and x ≥ a, k√(x−a) vanishes exactly at x = a. | Lean type and axiom check plus project lint |
+| [mo-473444](https://lefttosolve.com/p/mo-473444) | Every bounded entire function is constant. | Lean type and axiom check plus project lint |
+| [mo-496151](https://lefttosolve.com/p/mo-496151) | Cantor’s diagonal set proves that no function from a type onto its power set exists. | Lean type and axiom check plus project lint |
+| [mo-56749](https://lefttosolve.com/p/mo-56749) | The sumset of two finite integer intervals starting at zero is the interval up to the sum of their endpoints. | Lean type and axiom check plus project lint |
+| [mo-65664](https://lefttosolve.com/p/mo-65664) | An integer is nonnegative exactly when it is a sum of four integer squares. | Lean type and axiom check plus project lint |
+| [mo-69588](https://lefttosolve.com/p/mo-69588) | For a nonpositive coefficient J the only real solution of J arctan(x) = x is zero. | Lean type and axiom check plus project lint |
+| [mo-75496](https://lefttosolve.com/p/mo-75496) | Young’s product inequality holds for nonnegative reals and conjugate exponents. | Lean type and axiom check plus project lint |
+| [mo-76496](https://lefttosolve.com/p/mo-76496) | There exists an ultrafilter on the natural numbers extending the cofinite filter. | Lean type and axiom check plus project lint |
+| [mo-87914](https://lefttosolve.com/p/mo-87914) | From f = g²+h² one obtains f ≥ g² ≥ 0 and the two possible square-root signs for h. | Lean type and axiom check plus project lint |
+| [oeis-a336992](https://lefttosolve.com/p/oeis-a336992) | The first three component-gap counts from the bounded Collatz orbit construction are 0, 0 and 1. | Lean type and axiom check plus project lint |
+| [oeis-a384327](https://lefttosolve.com/p/oeis-a384327) | Shortest return lengths in the specified add-one/Collatz graph are 2, 2 and 3 for starts 1, 2 and 3. | Lean type and axiom check plus project lint |

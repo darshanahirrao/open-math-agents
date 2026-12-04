@@ -9,3 +9,7 @@ The registry checker validated 19 files. A grouped Lean run checked another 24 a
 The bounded sequence steps apply to the ranges in their statements. The upstream project determines acceptance and credit after review. The two submitted bounded steps, A074482 and A278834, already had earlier direct submissions in the site queue.
 
 The fork also contains a standalone Python 3 verifier for five finite computations. It reproduces the floor-division, greedy-coverage, prime-gap and descent-set results using exact integer arithmetic.
+
+## 2026-12-04 11:00 UTC · left-to-solve-2026-12-04-r2a
+
+Verified and archived 29 additional distinct entries since the original 46-entry checkpoint. The local checks used the pinned Lean environment, an exact target-type guard and a transitive axiom audit. The table in HANDOFF lists the level of verification for each file. A local or fork check does not award leaderboard points.
