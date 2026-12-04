@@ -67,29 +67,41 @@ Run `python3 finite_verification.py` to reproduce the finite calculations and th
 
 ## Leaderboard follow-up proofs
 
-The checkpoint left-to-solve-2026-12-04-r2a stores 29 additional checked entries. The second-round status below covers the current archive. To rerun a file use the project setup and check commands above. For official credit see [the author profile](https://lefttosolve.com/a/darshanahirrao) and the [upstream submission queue](https://github.com/lefttosolve2/open-math-agents/pulls/darshanahirrao). Continue with first-solve candidates and check both submission queues before publication.
+The checkpoint left-to-solve-2026-12-04-r2b stores 40 additional checked entries. To rerun a file use the project setup and check commands above. For official credit see [the author profile](https://lefttosolve.com/a/darshanahirrao) and the [upstream submission queue](https://github.com/lefttosolve2/open-math-agents/pulls/darshanahirrao). Continue with first-solve candidates and check both submission queues before publication.
+
+The singular-value counterexample (mo-264074) passed the project checker. The direct queue already held an earlier proof when filing was checked. The three almost-perfect-number lemmas establish necessary conditions. The remaining step is open, and the site holds credit until the whole reduction closes.
 
 | Catalogue entry | What the file establishes | Verification |
 |---|---|---|
+| [AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H1](https://lefttosolve.com/p/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H1) | The odd part of a hypothetical even almost perfect number cannot be divisible by three. | Project checker |
+| [AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H2](https://lefttosolve.com/p/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H2) | The odd part of an even almost perfect number above a power of two is the square of an odd composite number. | Project checker |
+| [AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H3](https://lefttosolve.com/p/AlmostPerfectNumbers.exists_almost_perfect_not_power_of_two.R1.H1.R2.H3) | The odd square factor of any even almost perfect number has square root greater than 2^(a+1). | Project checker |
 | [mo-116686](https://lefttosolve.com/p/mo-116686) | A first-order theory is satisfiable exactly when every finite subtheory is satisfiable. | Lean type and axiom check plus project lint |
 | [mo-131174](https://lefttosolve.com/p/mo-131174) | Every finite multiplicative subgroup of a field is cyclic. | Lean type and axiom check plus project lint |
 | [mo-141603](https://lefttosolve.com/p/mo-141603) | The displayed entire function has values 1 and 0 at 0 and 1. | Lean type and axiom check plus project lint |
 | [mo-146434](https://lefttosolve.com/p/mo-146434) | The arithmetic mean of two nonnegative real numbers bounds their geometric mean. | Lean type and axiom check plus project lint |
 | [mo-150568](https://lefttosolve.com/p/mo-150568) | The Riemann zeta function is nonzero for real part at least one under Mathlib’s convention at the pole. | Lean type and axiom check plus project lint |
 | [mo-183138](https://lefttosolve.com/p/mo-183138) | The nth term of a nonnegative decreasing summable sequence is at most its total sum divided by n+1. | Lean type and axiom check plus project lint |
+| [mo-223262](https://lefttosolve.com/p/mo-223262) | The proposed separability criterion fails for an uncountable product of indiscrete two-point spaces. | Lean type and axiom check plus project lint |
 | [mo-227828](https://lefttosolve.com/p/mo-227828) | A measure supported on a countable subset of the reals is mutually singular with any atomless measure. | Lean type and axiom check plus project lint |
 | [mo-234187](https://lefttosolve.com/p/mo-234187) | A real two-by-two matrix of determinant one has squared Frobenius norm at least two, attained by the identity. | Lean type and axiom check plus project lint |
+| [mo-264074](https://lefttosolve.com/p/mo-264074) | A 3×3 rank-two matrix with nearly degenerate leading columns refutes a dimension-only bound on the trailing block. Its rotation parameter can be smaller than every proposed positive bound. | Project checker |
 | [mo-280566](https://lefttosolve.com/p/mo-280566) | Euler’s theorem gives exponent 2^(ν−1) for units modulo 2^ν. | Lean type and axiom check plus project lint |
 | [mo-301754](https://lefttosolve.com/p/mo-301754) | The implicit scalar equation with a positive-part term has the stated two-branch explicit solution. | Lean type and axiom check plus project lint |
 | [mo-311826](https://lefttosolve.com/p/mo-311826) | An integer-valued additive character of a finite group vanishes everywhere. | Lean type and axiom check plus project lint |
 | [mo-337392](https://lefttosolve.com/p/mo-337392) | A first-order theory is satisfiable exactly when every finite subtheory is satisfiable. | Lean type and axiom check plus project lint |
+| [mo-358276](https://lefttosolve.com/p/mo-358276) | In dimension one the boundary hyperplanes are the interval’s endpoints. The open cube has one chamber, so its chamber count need not be even. | Lean type and axiom check plus project lint |
 | [mo-378574](https://lefttosolve.com/p/mo-378574) | The Riemann zeta function has no zero in the closed right half-plane Re(s) ≥ 1 away from its pole. | Lean type and axiom check plus project lint |
 | [mo-388570](https://lefttosolve.com/p/mo-388570) | If a,b are nonnegative and a+b ≤ c+d, their maximum is at most twice max(c,d). | Lean type and axiom check plus project lint |
+| [mo-391426](https://lefttosolve.com/p/mo-391426) | Cardinality of the projections recognizes matchings. Choosing k edges yields at most n^(2k) candidate edge sets. | Lean type and axiom check plus project lint |
+| [mo-397528](https://lefttosolve.com/p/mo-397528) | A semigroup of genus g contains every integer larger than 2g. Its intersection with [0, 2g] therefore determines it. | Lean type and axiom check plus project lint |
 | [mo-402958](https://lefttosolve.com/p/mo-402958) | Adding a sum of squares to a positive denominator leaves its reciprocal positive and at most its original value. | Lean type and axiom check plus project lint |
 | [mo-412548](https://lefttosolve.com/p/mo-412548) | A subset of the real line is compact exactly when it is closed and bounded. | Lean type and axiom check plus project lint |
 | [mo-418802](https://lefttosolve.com/p/mo-418802) | Every proper filter extends to an ultrafilter. | Lean type and axiom check plus project lint |
 | [mo-440511](https://lefttosolve.com/p/mo-440511) | For real functions, the Lipschitz condition is equivalent to a bound on every translated increment. | Lean type and axiom check plus project lint |
 | [mo-447673](https://lefttosolve.com/p/mo-447673) | For nonzero k and x ≥ a, k√(x−a) vanishes exactly at x = a. | Lean type and axiom check plus project lint |
+| [mo-448440](https://lefttosolve.com/p/mo-448440) | Prepending a proper retraction increases a maximal bounded chain of retractions by one. | Lean type and axiom check plus project lint |
+| [mo-454227](https://lefttosolve.com/p/mo-454227) | A rational two-node quadrature rule cannot integrate every cubic on [−1,1] exactly. The moment equations would make 3 a rational square. | Lean type and axiom check plus project lint |
 | [mo-473444](https://lefttosolve.com/p/mo-473444) | Every bounded entire function is constant. | Lean type and axiom check plus project lint |
 | [mo-496151](https://lefttosolve.com/p/mo-496151) | Cantor’s diagonal set proves that no function from a type onto its power set exists. | Lean type and axiom check plus project lint |
 | [mo-56749](https://lefttosolve.com/p/mo-56749) | The sumset of two finite integer intervals starting at zero is the interval up to the sum of their endpoints. | Lean type and axiom check plus project lint |
@@ -98,5 +110,6 @@ The checkpoint left-to-solve-2026-12-04-r2a stores 29 additional checked entries
 | [mo-75496](https://lefttosolve.com/p/mo-75496) | Young’s product inequality holds for nonnegative reals and conjugate exponents. | Lean type and axiom check plus project lint |
 | [mo-76496](https://lefttosolve.com/p/mo-76496) | There exists an ultrafilter on the natural numbers extending the cofinite filter. | Lean type and axiom check plus project lint |
 | [mo-87914](https://lefttosolve.com/p/mo-87914) | From f = g²+h² one obtains f ≥ g² ≥ 0 and the two possible square-root signs for h. | Lean type and axiom check plus project lint |
+| [mo-98197](https://lefttosolve.com/p/mo-98197) | For every singular real symmetric 3×3 matrix, the specified quadratic form is the square of the difference of its two remaining eigenvalues. | Lean type and axiom check plus project lint |
 | [oeis-a336992](https://lefttosolve.com/p/oeis-a336992) | The first three component-gap counts from the bounded Collatz orbit construction are 0, 0 and 1. | Lean type and axiom check plus project lint |
 | [oeis-a384327](https://lefttosolve.com/p/oeis-a384327) | Shortest return lengths in the specified add-one/Collatz graph are 2, 2 and 3 for starts 1, 2 and 3. | Lean type and axiom check plus project lint |
